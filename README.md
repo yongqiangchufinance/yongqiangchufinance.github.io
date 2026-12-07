@@ -5,7 +5,7 @@ A one-page site, with no build step. All files live in this folder:
 | File         | What it is                                                                 |
 |--------------|----------------------------------------------------------------------------|
 | `index.html` | The whole site: content, styles, and the small paper-filter script         |
-| `cv.pdf`     | Compiled from `Apps/Overleaf/CV/cv_chu.tex` (November 18, 2026)            |
+| `cv.pdf`     | Compiled from `Apps/Overleaf/CV/cv_chu.tex` (December 7, 2026)            |
 | `photo.jpg`  | Headshot, cropped to 4:5 (367×459 px) from `Non-Research/Other Documents/dr_chu_headshot.jpg`. A larger original (800 px wide or more) would look sharper on high-resolution screens. |
 
 ## Updating
@@ -13,7 +13,7 @@ A one-page site, with no build step. All files live in this folder:
 - **New working paper:** copy any `<li class="paper" ...>` block under `id="wp-list"` and edit it. (The `data-topics` attributes are left over from a removed topic filter and do nothing now.)
 - **Paper accepted:** move its block to `pub-top` or `pub-other`, add `data-year="2026"` (or `"forthcoming"`), and put the year in the `<div class="gutter">`. Keep each list sorted newest first.
 - **R&R status:** put it in the gutter, e.g. `<div class="gutter status">R&amp;R · JFQA</div>`.
-- **New CV:** overwrite `cv.pdf`, then update the month in the CV button text ("November 2026").
+- **New CV:** recompile `Apps/Overleaf/CV/cv_chu.tex` and overwrite `cv.pdf` with the result.
 
 ## Analytics
 
